@@ -13,11 +13,11 @@ Download the complete project folder so Proteus can find its firmware and librar
 
 Proteus reproduced all four gas and motion combinations.
 
-![Program 1 running in Proteus](Program%201/screenshots/proteus.jpg)
+![Program 1 running in Proteus](Program%201/proteus.jpg)
 
 ## [Program 2 · TrafficLight](Program%202/README.md)
 
 The LEDs and terminal messages matched S0 → S1 → S2 → S3 → S0 for two complete cycles in Proteus.
 
-![Program 2 running in Proteus](Program%202/screenshots/proteus.jpg)
+![Program 2 running in Proteus](Program%202/proteus.jpg)
 

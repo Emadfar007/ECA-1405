@@ -28,20 +28,20 @@ D2, D3 and D4 drive north–south red, yellow and green. D5, D6 and D7 drive eas
 
 ### Proteus circuit and output
 
-![Proteus in S3 with north–south red and east–west yellow and the terminal showing the state sequence](screenshots/proteus.jpg)
+![Proteus in S3 with north–south red and east–west yellow and the terminal showing the state sequence](proteus.jpg)
 
 ### Arduino program
 
-![States, pin assignments and setup](screenshots/arduino.jpg)
+![States, pin assignments and setup](arduino.jpg)
 
 <details>
 <summary>View the rest of the sketch in Arduino IDE</summary>
 
-![Resetting the LEDs and setting S0 and S1](screenshots/arduino-2.jpg)
+![Resetting the LEDs and setting S0 and S1](arduino-2.jpg)
 
-![Setting S2 and S3 and starting the timing loop](screenshots/arduino-3.jpg)
+![Setting S2 and S3 and starting the timing loop](arduino-3.jpg)
 
-![Delays and transitions back to S0](screenshots/arduino-4.jpg)
+![Delays and transitions back to S0](arduino-4.jpg)
 
 </details>
 

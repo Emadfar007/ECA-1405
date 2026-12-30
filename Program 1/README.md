@@ -32,18 +32,18 @@ The Virtual Terminal receives the gas reading, motion status, distance in centim
 
 ### Proteus circuit and output
 
-![SmartHome simulation with gas at zero, no motion and SYSTEM SAFE on the Virtual Terminal](screenshots/proteus.jpg)
+![SmartHome simulation with gas at zero, no motion and SYSTEM SAFE on the Virtual Terminal](proteus.jpg)
 
 ### Arduino program
 
-![Pin assignments, threshold and setup](screenshots/arduino.jpg)
+![Pin assignments, threshold and setup](arduino.jpg)
 
 <details>
 <summary>View the rest of the sketch in Arduino IDE</summary>
 
-![Ultrasonic measurement and output control](screenshots/arduino-2.jpg)
+![Ultrasonic measurement and output control](arduino-2.jpg)
 
-![Terminal messages and alarm priority](screenshots/arduino-3.jpg)
+![Terminal messages and alarm priority](arduino-3.jpg)
 
 </details>
 
